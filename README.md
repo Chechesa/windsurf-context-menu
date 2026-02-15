@@ -8,6 +8,28 @@ This repository also includes the **English version** of the instructions below 
 
 ---
 
+## Update Antigravity (archivo separado)
+
+Si estas en la version/update Antigravity y quieres mantener el script original intacto, usa:
+
+```powershell
+.\Add-Antigravity-Context-Fix.ps1
+```
+
+Ruta manual:
+
+```powershell
+.\Add-Antigravity-Context-Fix.ps1 -AppPath "C:\Program Files\Antigravity\antigravity.exe"
+```
+
+Desinstalar:
+
+```powershell
+.\Add-Antigravity-Context-Fix.ps1 -Uninstall
+```
+
+---
+
 ## 🇪🇸 Instrucciones en Español
 
 ### 🧩 Características
@@ -175,3 +197,25 @@ to restore missing Windsurf Explorer integration for Windows users.
 ### 📝 License
 
 MIT License — free to use, modify, and share.
+
+---
+
+## Antigravity Update (separate file)
+
+If you are on the Antigravity update and want to keep the original script untouched, run:
+
+```powershell
+.\Add-Antigravity-Context-Fix.ps1
+```
+
+Custom path:
+
+```powershell
+.\Add-Antigravity-Context-Fix.ps1 -AppPath "C:\Program Files\Antigravity\antigravity.exe"
+```
+
+Remove the entry:
+
+```powershell
+.\Add-Antigravity-Context-Fix.ps1 -Uninstall
+```
